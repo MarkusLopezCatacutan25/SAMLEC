@@ -1,0 +1,224 @@
+h1{
+    font-family: serif;
+    color: #ffffff;
+    text-shadow: #333;
+}
+
+body {  
+    background-image: url('bg1.png');  
+    background-size: cover; /* Ensure the image covers the whole area */  
+    background-position: center; /* Center the image */  
+    background-repeat: no-repeat; /* Prevent the image from repeating */  
+    height: 100vh;  
+    margin: 0;   
+}  
+
+.header {  
+   
+    display: flex; /* Use flexbox */  
+    justify-content: center; /* Center horizontally */  
+    align-items: center; /* Center vertically */  
+    height: 80px; /* Increase height */  
+    position: relative; /* Enables positioning of the icon */  
+}  
+
+.site-title {  
+    font-family: 'Poppins', sans-serif; /* Ensure this also uses the new font */  
+    font-size: 2rem;  
+    font-weight: 600; /* Use a weight that suits your design */  
+    margin: 0;  
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.3);   
+}  
+
+.nav-container {  
+    margin-right: auto;  
+}  
+
+.nav-container a {  
+    color: white;  
+    text-decoration: none;  
+    padding: 10px;  
+    display: block;  
+    transition: box-shadow 0.3s ease; /* Smooth transition for shadow */  
+}  
+
+.nav-container a:hover {  
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.5); /* Blurred shadow effect */  
+}  
+
+
+.navbar {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    padding: 10px;
+    border-radius: 5px;
+}
+
+.navbar ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    gap: 10px;
+}
+
+.navbar ul li {
+    display: inline;
+}
+
+.navbar ul li a {
+    color: white;
+    text-decoration: none;
+    padding: 10px;
+}
+
+.navbar ul li a:hover {
+    font-weight: Bolder;
+}
+
+
+.main-content {  
+    margin-left: 250px; /* Space for the sidebar */  
+    padding: 20px; /* Add padding for better spacing */  
+    background-color: rgba(255, 255, 255, 0.9); /* Light background for contrast */  
+    border-radius: 10px; /* Rounded corners */  
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);  /* Light shadow for depth */  
+}  
+
+/* User Container Styles */  
+.user-container {  
+    padding: 20px; /* Additional padding around the table */  
+    margin: 20px auto; /* Center the container with auto margins */  
+    max-width: 80%; /* Set a maximum width to control size */  
+    background-color: rgba(255, 255, 255, 0.9); /* Optional: Add a background for contrast */  
+    border-radius: 10px; /* Optional: Rounded corners */  
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);  /* Light shadow for depth */  
+}  
+
+/* User Table */  
+.user-table {  
+    width: 100%; /* Full width of the container */  
+    border-collapse: collapse; /* Remove gaps between cells */  
+}  
+
+.user-table th, .user-table td {  
+    padding: 10px; /* Space inside table cells */  
+    border-bottom: 1px solid #ddd; /* Line under table rows */  
+}  
+
+.user-table th {  
+    background-color: #f4f4f4; /* Light gray for headers */  
+}  
+
+/* Button Styles */  
+.arrange-button {  
+    background-color: #007bff; /* Blue background */  
+    color: white; /* White text */  
+    padding: 5px 10px; /* Button padding */  
+    border: none; /* Remove border */  
+    border-radius: 5px; /* Rounded corners */  
+    cursor: pointer; /* Pointer cursor on hover */  
+    text-decoration: none; /* Remove underline */  
+}  
+
+.arrange-button:hover {  
+    background-color: #0056b3; /* Darker blue on hover */  
+}  
+
+
+.form-container {  
+    display: flex;  
+    justify-content: center;  /* Center horizontally */  
+    align-items: center;      /* Center vertically */  
+    height: 100vh;           /* Full viewport height */  
+    position: absolute;      
+    top: 0;                  /* Align to top */  
+    left: 0;                 /* Align to left */  
+    width: 100%;             /* Full width */  
+}  
+
+.form {  
+    justify-content: center;  /* Center horizontally */  
+    align-items: center;      /* Center vertically */  
+    background-color: #737373;  
+    display: block;  
+    padding: 2rem;  
+    max-width: 1170px;         /* Set max width */  
+    width: 90%;                /* Make it responsive */  
+    border-radius: 1rem;  
+    box-shadow: 0 20px 40px -10px rgba(0, 0, 0, 0.3), 0 10px 20px -8px rgba(0, 0, 0, 0.2);  
+}
+
+.form-title {  
+    font-size: 2rem; /* Larger title */
+    line-height: 2.25rem;  
+    font-weight: 700; /* Bolder title */
+    text-align: center;  
+    color: #fff;  
+    margin-bottom: 1.5rem; /* Added space below title */
+}  
+
+.input-container {  
+    margin: 12px 0; /* Provide space between input fields */  
+}  
+
+.input-container input {  
+    background-color: #fff;  
+    padding: 1.25rem;  
+    padding-right: 3rem;  
+    font-size: 1rem;  
+    line-height: 1.5rem;  
+    width: 80%; /* Updated width to 80% */  
+    border-radius: 0.75rem;  
+    box-shadow: 0 2px 4px 0 rgba(0, 0, 0, 0.1);  
+    margin: 12px auto; /* Centering with auto margins */  
+    display: block; /* Ensures the block-level behavior */  
+}  
+
+.submit {  
+    display: block;  
+    padding: 1rem 1.5rem; /* Larger button padding */
+    background-color: #ffffff;  
+    color: #4a4a4a;  
+    font-size: 1rem; /* Larger button text */
+    line-height: 1.5rem;  
+    font-weight: 600;  
+    width: 100%;  
+    border-radius: 0.75rem;  
+    text-transform: uppercase;  
+    margin-top: 1rem; /* Space above button */
+    transition: background-color 0.3s ease; /* Smooth hover effect */
+}  
+
+.submit:hover {
+    background-color: #433ad1; /* Slightly darker on hover */
+}
+
+.signup-link {  
+    color: #e0e0e0; /* Lighter color for better visibility */
+    font-size: 1rem;  
+    line-height: 1.5rem;  
+    text-align: center;  
+    margin-top: 1rem;  
+}  
+
+.signup-link a {  
+    text-decoration: underline;  
+    color: #ffffff; /* White link color */
+    transition: color 0.3s ease;  
+}  
+
+.signup-link a:hover {
+    color: #d0d0d0; /* Slight color change on hover */
+}
+
+.footer {  
+    background-color: #fff;  
+    color: #333; /* Assuming a darker color for text */  
+    text-align: center;  
+    padding: 1rem;  
+    position: fixed;  
+    bottom: 0;  
+    width: 100%;  
+}  

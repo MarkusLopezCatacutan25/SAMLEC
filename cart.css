@@ -1,0 +1,192 @@
+body {  
+    background-image: url('bg1.png');  
+    background-size: cover;  
+    background-position: center;  
+    background-repeat: no-repeat;  
+    height: 100vh;  
+    margin: 0;  
+    font-family: 'Poppins', sans-serif;  
+}  
+
+.main-container {  
+    max-width: 800px;  
+    margin: 0 auto;  
+    padding: 20px;  
+    background-color: rgba(255, 255, 255, 0.9);  
+    border-radius: 10px;  
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);  
+    position: relative;  
+    z-index: 1;  
+}  
+
+.site-title {  
+    font-size: 2.5rem;  
+    font-weight: bold;  
+    margin-bottom: 20px;  
+    text-align: center;  
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.3);  
+    color: #333;  
+}  
+
+.navbar {  
+    background-color: rgba(51, 51, 51, 0.9);  
+    padding: 12px;  
+    border-radius: 5px;  
+    margin-bottom: 20px;  
+}  
+
+.navbar ul {  
+    display: flex;  
+    justify-content: center;  
+    gap: 15px;  
+}  
+
+.navbar ul li a {  
+    color: #fff;  
+    text-decoration: none;  
+    padding: 10px 15px;  
+    transition: all 0.3s ease;  
+}  
+
+.navbar ul li a:hover {  
+    font-weight: bold;  
+    background-color: rgba(255, 255, 255, 0.2);  
+    border-radius: 4px;  
+}  
+
+.header {  
+    display: flex;  
+    justify-content: center;  
+    align-items: center;  
+    height: 80px;  
+    margin-bottom: 20px;  
+    background-color: rgba(51, 51, 51, 0.8);  
+}  
+
+.header-info {  
+    display: flex;  
+    justify-content: flex-end;  
+    align-items: center;  
+    color: white;  
+}  
+
+.cart-summary {  
+    text-align: right;  
+    background-color: rgba(51, 51, 51, 0.8);  
+    padding: 8px 15px;  
+    border-radius: 20px;  
+    color: white;  
+}  
+
+.cart-container {  
+    background-color: #fefefe;  
+    padding: 20px;  
+    border-radius: 10px;  
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);  
+    margin-top: 20px;  
+}  
+
+.cart-products {  
+    display: flex;  
+    flex-direction: column;  
+    gap: 15px;  
+}  
+
+.cart-item {  
+    display: flex;  
+    align-items: center;  
+    background-color: #fff;  
+    padding: 10px;  
+    border-radius: 8px;  
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);  
+    width: 98%;  
+    justify-content: space-between;  
+    position: relative;  
+    max-height: 100px; /* Added height for uniformity */  
+    overflow: hidden;   /* Ensures no overflow */  
+}  
+
+.cart-item img {  
+    width: 80px; /* Fixed image size for consistency */  
+    height: 80px; /* Set height to match width */  
+    object-fit: cover; /* Ensures image does not stretch */  
+    border-radius: 5px;  
+    margin-right: 15px;  
+}  
+
+.product-details {  
+    flex: 1;  
+    display: flex;  
+    flex-direction: column;  
+    justify-content: center;  
+    padding-right: 10px; /* Space to prevent content squeezing */  
+}  
+
+.input-container {  
+    display: flex;  
+    flex-direction: column; /* Keeps checkbox and input vertical */  
+    align-items: flex-start; /* Aligns items to the start instead of center */  
+    margin-right: 15px; /* Space between input container and image */  
+}
+
+.quantity-input {  
+    width: 50px; /* Smaller width for quantity input */  
+    margin-right: 10px; /* Space between input and checkbox */  
+}  
+
+.checkbox {  
+    transform: scale(1.5); /* Larger checkbox size for easier clicking */  
+    cursor: pointer;  
+    margin-bottom: 5px; /* Space between checkbox and the image */  
+}  
+
+.remove-button {  
+    background-color: #e74c3c;  
+    color: white;  
+    border: none;  
+    padding: 12px 20px;  
+    border-radius: 5px;  
+    cursor: pointer;  
+    transition: background 0.3s;  
+    position: absolute;  
+    bottom: 10px;  
+    right: 10px;  
+}  
+
+.remove-button:hover {  
+    background-color: #c0392b;  
+}  
+
+.checkout-summary {  
+    margin-top: 20px;  
+    text-align: right;  
+}  
+
+.checkout-summary p {  
+    font-weight: bold;  
+    font-size: 1.5rem;  
+}  
+
+.checkout-button {  
+    background-color: #494949;  
+    color: white;  
+    border: none;  
+    padding: 15px 20px;  
+    border-radius: 5px;  
+    cursor: pointer;  
+    width: 100%;  
+    transition: background 0.3s;  
+}  
+
+.checkout-button:hover {  
+    background-color: #2980b9;  
+}  
+
+footer {  
+    text-align: center;  
+    padding: 15px;  
+    background-color: rgba(51, 51, 51, 0.9);  
+    color: white;  
+    margin-top: 20px;  
+    border-radius: 5px;  
+}
